@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PracVerse | Practical Science &amp; Technology</title>
+<meta name="description" content="PracVerse, founded by IIT and IIM alumni, brings the textbook to life: students build, code and fly drones, train AI and work with robotics and 3D printing, from Class 1 to 12.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__pvReady)document.documentElement.classList.remove("js")},4000);</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="orn" viewBox="0 0 200 20"><path d="M0 10 H80 M120 10 H200" stroke="currentColor" stroke-width="1" fill="none"/><path d="M100 2.5 L107.5 10 L100 17.5 L92.5 10Z" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="86" cy="10" r="1.8" fill="currentColor"/><circle cx="114" cy="10" r="1.8" fill="currentColor"/></symbol>
+    <symbol id="corner" viewBox="0 0 60 60"><path d="M1 44 V1 H44 M9 32 V9 H32" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M1 1 L15 15" stroke="currentColor" stroke-width="1.4"/><circle cx="17.5" cy="17.5" r="2.6" fill="currentColor"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 8h18M3 16h18"/></symbol>
+  </defs>
+</svg>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="PracVerse, back to top"><img src="assets/logo.png" alt="" width="40" height="30"><span>PRACVERSE</span></a>
+  <nav aria-label="Main"><ul id="menu">
+    <li><a href="#premise">Premise</a></li>
+    <li><a href="#method">Method</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#schools">For Schools</a></li>
+    <li><a href="#field-notes">Field Notes</a></li>
+    <li><a href="#correspondence">Contact</a></li>
+  </ul></nav>
+  <a class="btn btn-line" href="#correspondence">Request a visit</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg width="26" height="26"><use href="#menu"/></svg></button>
+</header>
+
+<main id="top">
+<!-- ======================== THE VOLUME ======================== -->
+<section class="stage" id="stage" aria-label="Introduction">
+  <div class="stage-pin">
+    <div class="table-line" aria-hidden="true"></div>
+
+    <div class="captions">
+      <div class="cap c1">
+        <span class="caps">PracVerse · Founded by alumni of IIT &amp; IIM</span>
+        <h1>Every great idea begins <em>in a book.</em></h1>
+      </div>
+      <div class="cap c2" aria-hidden="true">
+        <span class="caps">The problem</span>
+        <h2>Most children only ever <em>read</em> it.</h2>
+        <p>Lift, circuits and intelligent machines, learnt from pages and diagrams.</p>
+      </div>
+      <div class="cap c3" aria-hidden="true">
+        <span class="caps">Our answer</span>
+        <h2>We teach them to <em>build it, and fly it.</em></h2>
+        <p>Drones, aircraft, AI, robotics and 3D printing, taught hands-on from Class 1 to 12.</p>
+      </div>
+    </div>
+
+    <div class="scene" id="scene">
+      <div class="zoom" id="zoom">
+        <div class="book" id="book" aria-hidden="true">
+          <div class="book-shadow"></div>
+          <div class="board"></div>
+          <div class="edge-b"></div>
+          <div class="edge-r"></div>
+          <div class="spine"></div>
+
+          <!-- right page: Chapter 1 -->
+          <div class="page page-r" id="pageR">
+            <div class="tb">
+              <div class="tb-head"><span>Chapter 1</span><span>Aeronautics</span></div>
+              <h3>How Things Fly</h3>
+              <p>An aeroplane stays in the air because four forces act on it. When lift is greater than weight and thrust is greater than drag, it climbs.</p>
+              <svg class="diagram" id="diag" viewBox="0 0 200 110">
+                <g class="d-plane">
+                  <path pathLength="1" d="M40 58 Q40 50 56 50 L140 50 Q160 52 162 58 Q160 64 140 66 L56 66 Q40 64 40 58Z"/>
+                  <path pathLength="1" d="M88 60 L74 82 L92 82 L108 60"/>
+                  <path pathLength="1" d="M50 52 L42 36 L52 37 L62 50"/>
+                  <path pathLength="1" d="M136 50 Q144 44 152 47"/>
+                </g>
+                <g class="d-force">
+                  <path pathLength="1" d="M100 44 V14 M95 20 L100 14 L105 20"/>
+                  <path pathLength="1" d="M100 72 V102 M95 96 L100 102 L105 96"/>
+                  <path pathLength="1" d="M166 58 H196 M190 53 L196 58 L190 63"/>
+                  <path pathLength="1" d="M36 58 H6 M12 53 L6 58 L12 63"/>
+                </g>
+                <text x="106" y="20">Lift</text><text x="106" y="101">Weight</text><text x="168" y="51">Thrust</text><text x="8" y="51">Drag</text>
+              </svg>
+              <div class="fig-cap">Fig. 1.1 Forces acting on an aeroplane</div>
+              <div class="activity">
+                <div><b>Activity 1.1</b>Fold a paper plane. Change one fold at a time and measure how far it glides.</div>
+                <svg class="folds" id="folds" viewBox="0 0 100 50"><path pathLength="1" d="M4 26 L96 6 L40 34 Z"/><path pathLength="1" d="M40 34 L96 6 L48 46 Z"/><path pathLength="1" d="M40 34 L48 46 L32 37"/></svg>
+              </div>
+            </div>
+            <div class="folio">1</div>
+            <div class="cast" id="cast"></div>
+          </div>
+
+          <!-- the cover -->
+          <div class="cover" id="cover">
+            <div class="face front">
+              <div class="tc-top"><img src="assets/logo.png" alt=""><span>PRACVERSE</span></div>
+              <div class="tc-title">
+                <div class="tc-kicker">Textbook</div>
+                <div class="tc-h">Practical Science<br>&amp; Technology</div>
+                <div class="tc-sub">Drones · Aeronautics · AI · Robotics</div>
+              </div>
+              <div class="tc-art">
+                <svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice">
+                  <defs><linearGradient id="cSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc6ee"/><stop offset="1" stop-color="#eaf4fc"/></linearGradient></defs>
+                  <rect width="200" height="120" fill="url(#cSky)"/>
+                  <circle cx="162" cy="28" r="11" fill="#f1cf8c"/>
+                  <path d="M0 94 Q50 78 100 90 T200 86 V120 H0Z" fill="#a9c9b4"/>
+                  <path d="M0 105 Q60 95 120 105 T200 102 V120 H0Z" fill="#6f9f84"/>
+                  <path d="M18 86 Q70 38 146 46" fill="none" stroke="#0b2f8f" stroke-width=".9" stroke-dasharray="3 3" opacity=".55"/>
+                  <g transform="rotate(-6 152 46)" fill="#0b2f8f"><path d="M138 46 Q140 43.5 146 43.5 L160 43.5 Q166 44 167 46 Q166 48 160 48.5 L146 48.5 Q140 48.5 138 46Z"/><path d="M150 46 L144 37 L148.5 37 L157 46Z"/><path d="M150 46.5 L145 55 L149.5 55 L157 46.5Z"/><path d="M140 45.5 L137 39.5 L140.5 39.5 L144 45.5Z"/></g>
+                  <path d="M28 74 L56 63 L41 79Z" fill="#fff"/><path d="M41 79 L56 63 L43 84Z" fill="#d3dcea"/>
+                </svg>
+              </div>
+              <div class="tc-foot"><span>Classes 1 – 12</span><span>Pracverse Education</span></div>
+              <div class="gloss"></div>
+              <div class="hinge"></div>
+              <div class="shade" id="shadeF"></div>
+            </div>
+            <div class="face back">
+              <div class="page">
+                <div class="toc">
+                  <div class="plate"><span>This book belongs to</span><i></i><span>Class</span><i></i></div>
+                  <h3>Contents</h3>
+                  <svg class="orn"><use href="#orn"/></svg>
+                  <ol>
+                    <li><a href="#premise" tabindex="-1"><b>I</b>The Premise<i></i>1</a></li>
+                    <li><a href="#method" tabindex="-1"><b>II</b>The Method<i></i>2</a></li>
+                    <li><a href="#programs" tabindex="-1"><b>III</b>Programs<i></i>3</a></li>
+                    <li><a href="#schools" tabindex="-1"><b>IV</b>For Schools<i></i>4</a></li>
+                    <li><a href="#projects" tabindex="-1"><b>V</b>Projects<i></i>5</a></li>
+                    <li><a href="#partners" tabindex="-1"><b>VI</b>Partnerships<i></i>6</a></li>
+                    <li><a href="#field-notes" tabindex="-1"><b>VII</b>Field Notes<i></i>7</a></li>
+                    <li><a href="#authors" tabindex="-1"><b>VIII</b>The Authors<i></i>8</a></li>
+                    <li><a href="#correspondence" tabindex="-1"><b>IX</b>Correspondence<i></i>9</a></li>
+                  </ol>
+                </div>
+                <div class="folio">ii</div>
+              </div>
+              <div class="shade" id="shadeB"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- aircraft that fly out of the book -->
+        <svg class="trails" id="trails" aria-hidden="true"></svg>
+        <div class="prop p-trainer" id="pTrainer" aria-hidden="true"><div class="float">
+          <svg viewBox="0 0 240 110">
+            <defs>
+              <linearGradient id="gBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d3e3"/></linearGradient>
+              <linearGradient id="gWing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ecc985"/><stop offset="1" stop-color="#b1823c"/></linearGradient>
+              <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe6ff"/><stop offset="1" stop-color="#3a64ad"/></linearGradient>
+            </defs>
+            <path d="M108 44 L128 44 L122 26 L114 26Z" fill="#a0742f"/>
+            <path d="M30 50 L18 16 Q18 12 24 13 L42 16 L58 48Z" fill="#0b2f8f"/>
+            <path d="M20 56 Q24 44 60 42 L170 40 Q206 42 214 56 Q206 70 170 72 L60 70 Q24 68 20 56Z" fill="url(#gBody)"/>
+            <path d="M22 52 L60 50 L60 58 L24 58 Q18 56 22 52Z" fill="#0a1a3f"/>
+            <path d="M40 58 L200 55.5 L205 59 L40 63Z" fill="#0b2f8f"/>
+            <path d="M150 41 Q160 26 186 30 Q198 34 204 46 L150 46Z" fill="url(#gGlass)"/>
+            <path d="M96 56 L134 56 L119 98 Q117 102 111 102 L103 102Z" fill="url(#gWing)"/>
+            <path d="M110 72 L106 88 M170 70 L172 86" stroke="#0a1a3f" stroke-width="3"/>
+            <circle cx="106" cy="91" r="6" fill="#141b2b"/><circle cx="172" cy="89" r="5" fill="#141b2b"/>
+            <path d="M214 56 Q222 49 229 56 Q222 63 214 56Z" fill="#b8925a"/>
+            <ellipse class="spin-v" cx="227" cy="56" rx="3.5" ry="36" fill="#0a1a3f" opacity=".35"/>
+          </svg></div></div>
+        <div class="prop p-jet" id="pJet" aria-hidden="true"><div class="float">
+          <svg viewBox="0 0 260 100">
+            <path d="M130 40 L152 40 L140 20 L132 20Z" fill="#8392ab"/>
+            <path d="M34 46 L16 8 Q16 4 22 5 L44 8 L74 44Z" fill="#0b2f8f"/>
+            <path d="M14 50 Q16 40 50 38 L210 36 Q240 38 252 50 Q240 60 210 62 L50 62 Q16 60 14 50Z" fill="url(#gBody)"/>
+            <path d="M30 56 L232 55 Q242 58 230 61 L50 62 Q30 61 30 56Z" fill="#b6c1d4"/>
+            <path d="M40 52 L236 50 L241 52.5 L40 54.5Z" fill="#b8925a"/>
+            <g fill="#2a3f6b"><circle cx="66" cy="46" r="1.9"/><circle cx="76" cy="46" r="1.9"/><circle cx="86" cy="46" r="1.9"/><circle cx="96" cy="46" r="1.9"/><circle cx="106" cy="46" r="1.9"/><circle cx="116" cy="45.8" r="1.9"/><circle cx="160" cy="45.5" r="1.9"/><circle cx="170" cy="45.4" r="1.9"/><circle cx="180" cy="45.3" r="1.9"/><circle cx="190" cy="45.2" r="1.9"/><circle cx="200" cy="45.1" r="1.9"/><circle cx="210" cy="45" r="1.9"/></g>
+            <path d="M227 42 Q238 42 244 47 L232 47Z" fill="#2a3f6b"/>
+            <path d="M24 50 L56 48 L44 60 L28 60Z" fill="#0a1a3f"/>
+            <path d="M110 55 L152 55 L122 93 L104 93Z" fill="#a3b2ca"/>
+            <rect x="118" y="64" width="32" height="13" rx="6.5" fill="#0a1a3f"/>
+            <ellipse cx="150" cy="70.5" rx="3" ry="6.5" fill="#b8925a"/>
+          </svg></div></div>
+        <div class="prop p-paper" id="pPaper1" aria-hidden="true"><div class="float slow">
+          <svg viewBox="0 0 160 80"><path d="M4 34 L156 6 L60 46Z" fill="#ffffff"/><path d="M28 30 L120 13 M38 36 L104 24" stroke="#bfd3ee" stroke-width="1"/><path d="M60 46 L156 6 L72 70Z" fill="#d9e1ec"/><path d="M60 46 L72 70 L48 52Z" fill="#b9c5d6"/><path d="M4 34 L60 46 L48 52Z" fill="#eef2f8"/></svg></div></div>
+        <div class="prop p-paper" id="pPaper2" aria-hidden="true"><div class="float slow">
+          <svg viewBox="0 0 160 80"><path d="M4 34 L156 6 L60 46Z" fill="#ffffff"/><path d="M28 30 L120 13 M38 36 L104 24" stroke="#bfd3ee" stroke-width="1"/><path d="M60 46 L156 6 L72 70Z" fill="#d9e1ec"/><path d="M60 46 L72 70 L48 52Z" fill="#b9c5d6"/><path d="M4 34 L60 46 L48 52Z" fill="#eef2f8"/></svg></div></div>
+        <div class="prop p-drone" id="pDrone" aria-hidden="true"><div class="float">
+          <svg viewBox="0 0 220 110">
+            <path d="M110 60 L40 38 M110 60 L180 38" stroke="#2a3446" stroke-width="7" stroke-linecap="round"/>
+            <rect x="32" y="28" width="16" height="14" rx="4" fill="#141b2b"/><rect x="172" y="28" width="16" height="14" rx="4" fill="#141b2b"/>
+            <ellipse class="spin-h" cx="40" cy="25" rx="34" ry="5" fill="#a9b8cf" opacity=".6"/><ellipse class="spin-h" cx="180" cy="25" rx="34" ry="5" fill="#a9b8cf" opacity=".6"/>
+            <path d="M78 52 Q110 36 142 52 L136 76 Q110 86 84 76Z" fill="#1d2a44"/>
+            <path d="M88 51 Q110 42 132 51 Q110 48 88 51Z" fill="#40557f"/>
+            <path d="M82 66 Q110 74 138 66" stroke="#b8925a" stroke-width="3" fill="none"/>
+            <circle cx="110" cy="80" r="8" fill="#0a1a3f" stroke="#b8925a" stroke-width="2"/><circle cx="108" cy="78" r="2.5" fill="#86b7ff"/>
+            <path d="M92 80 L84 100 M128 80 L136 100 M74 100 H96 M124 100 H146" stroke="#2a3446" stroke-width="3.5" stroke-linecap="round"/>
+            <circle class="led" cx="96" cy="60" r="2.5" fill="#56e39f"/>
+          </svg></div></div>
+      </div>
+    </div>
+
+    <div class="cue caps" id="cue" aria-hidden="true">Scroll to open<span class="line"></span></div>
+    <a class="skip caps" href="#premise">Skip introduction</a>
+    <div class="paper-fade" id="paperFade" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ======================== I. PREMISE ======================== -->
+<section class="chapter" id="premise" aria-labelledby="h-premise">
+  <div class="wrap">
+    <div class="runhead caps" data-reveal><span>PracVerse</span><span>I · The Premise</span></div>
+    <div class="premise">
+      <div>
+        <span class="ch-label caps" data-reveal>Chapter I</span>
+        <h2 id="h-premise" data-split>Children read about the future. <em>Ours build it.</em></h2>
+      </div>
+      <div>
+        <p class="lede dropcap" data-reveal>PracVerse is an education company founded by alumni of IIT and IIM. We turn textbook ideas into things students hold, code and fly: drones, artificial intelligence and machine learning, robotics, IoT and 3D printing.</p>
+        <p class="lede" data-reveal>Our trainers are drone pilots and engineers. Every session ends with something that works, not something memorised.</p>
+        <div class="cta" data-reveal>
+          <a class="btn btn-solid" href="#correspondence">Request a school visit <svg><use href="#arrow"/></svg></a>
+          <a class="btn btn-line" href="#programs">View programs</a>
+        </div>
+      </div>
+    </div>
+    <div class="stats" id="stats">
+      <div class="stat" data-reveal><div class="n" data-count="10000" data-suffix="+">10,000+</div><div class="l caps">Students educated</div></div>
+      <div class="stat" data-reveal><div class="n" data-count="45" data-suffix="+">45+</div><div class="l caps">Partner institutions</div></div>
+      <div class="stat" data-reveal><div class="n" data-count="10" data-suffix="+">10+</div><div class="l caps">Cities reached</div></div>
+      <div class="stat" data-reveal><div class="n" data-count="100" data-suffix="%">100%</div><div class="l caps">Student satisfaction</div></div>
+    </div>
+    <div class="shift">
+      <div data-reveal><s>Reading about lift and drag</s><strong>Flying a drone they assembled</strong></div>
+      <div data-reveal><s>Memorising what AI is</s><strong>Training a model, then testing it</strong></div>
+      <div data-reveal><s>Copying code from the board</s><strong>Programming a flight path</strong></div>
+      <div data-reveal><s>Drawing circuit diagrams</s><strong>Wiring sensors that respond</strong></div>
+    </div>
+    <div class="folio-foot">1</div>
+  </div>
+</section>
+
+<!-- ======================== II. METHOD ======================== -->
+<section class="chapter" id="method" aria-labelledby="h-method">
+  <div class="wrap">
+    <div class="runhead caps" data-reveal><span>PracVerse</span><span>II · The Method</span></div>
+    <span class="ch-label caps" data-reveal>Chapter II</span>
+    <h2 id="h-method" data-split>Theory arrives <em>when it is needed.</em></h2>
+    <p class="lede" data-reveal>Every PracVerse session follows the same four movements. Concepts are introduced at the moment a student needs them to make something work.</p>
+    <div class="method">
+      <div class="m" data-reveal><div class="rn">i.</div>
+        <svg viewBox="0 0 54 54"><path d="M27 6 L45 16.5 V37.5 L27 48 L9 37.5 V16.5 Z"/><circle cx="27" cy="27" r="8"/></svg>
+        <h3>Build</h3><p>Students assemble drones and robots from parts, and learn what each part does by holding it.</p></div>
+      <div class="m" data-reveal><div class="rn">ii.</div>
+        <svg viewBox="0 0 54 54"><path d="M18 14 L6 27 L18 40 M36 14 L48 27 L36 40 M31 10 L23 44"/></svg>
+        <h3>Code</h3><p>From visual blocks to Python: flight paths, sensor logic and machine-learning models.</p></div>
+      <div class="m" data-reveal><div class="rn">iii.</div>
+        <svg viewBox="0 0 54 54"><circle cx="13" cy="13" r="8"/><circle cx="41" cy="13" r="8"/><circle cx="13" cy="41" r="8"/><circle cx="41" cy="41" r="8"/><rect x="20" y="20" width="14" height="14" rx="3"/></svg>
+        <h3>Fly</h3><p>Every build is tested for real. Failure is part of the method; it is how engineers learn.</p></div>
+      <div class="m" data-reveal><div class="rn">iv.</div>
+        <svg viewBox="0 0 54 54"><path d="M8 10 H46 V34 H8 Z M27 34 V46 M17 46 H37"/><path d="M15 26 L23 19 L30 24 L39 15"/></svg>
+        <h3>Present</h3><p>Students present their work to parents and staff. Every child receives a progress report.</p></div>
+    </div>
+    <div class="folio-foot">2</div>
+  </div>
+</section>
+
+<!-- ======================== III. PROGRAMS ======================== -->
+<section class="chapter" id="programs" aria-labelledby="h-programs">
+  <div class="wrap">
+    <div class="runhead caps" data-reveal><span>PracVerse</span><span>III · Programs</span></div>
+    <span class="ch-label caps" data-reveal>Chapter III</span>
+    <h2 id="h-programs" data-split>Life with <em>Drone &amp; AI.</em></h2>
+    <p class="lede" data-reveal>India's first structured Drone and AI program for schools, with an outline tailored to each grade from Class 1 to 12.</p>
+    <div class="prog" role="table" aria-label="Programs">
+      <div class="prow head caps" role="row"><span role="columnheader">Program</span><span role="columnheader">For</span><span role="columnheader">Length</span><span role="columnheader">Overview</span><span></span></div>
+      <div class="prow" role="row" data-reveal><h3 role="cell">Year-Long Future Tech Program</h3><span class="who" role="cell">Schools</span><span class="len" role="cell">30 sessions</span><p role="cell">Drone technology, AI, 3D printing, robotics and IoT across the school year, from first build to final showcase.</p><svg aria-hidden="true"><use href="#arrow"/></svg></div>
+      <div class="prow" role="row" data-reveal><h3 role="cell">Short-Term Curriculum Integration</h3><span class="who" role="cell">Schools</span><span class="len" role="cell">16 sessions</span><p role="cell">A two-to-three-month module run in activity periods, once or twice a week.</p><svg aria-hidden="true"><use href="#arrow"/></svg></div>
+      <div class="prow" role="row" data-reveal><h3 role="cell">Summer Camp</h3><span class="who" role="cell">Students</span><span class="len" role="cell">12 sessions</span><p role="cell">Drone technology and AI in the holidays, ending in a flight demonstration.</p><svg aria-hidden="true"><use href="#arrow"/></svg></div>
+      <div class="prow" role="row" data-reveal><h3 role="cell">Drone &amp; AI Workshop</h3><span class="who" role="cell">Schools</span><span class="len" role="cell">4 hours</span><p role="cell">A single day to assemble, code and fly. The simplest way to see PracVerse at your school.</p><svg aria-hidden="true"><use href="#arrow"/></svg></div>
+      <div class="prow" role="row" data-reveal><h3 role="cell">Drone Engineering &amp; Aeronautical Systems</h3><span class="who" role="cell">Colleges</span><span class="len" role="cell">15 hours</span><p role="cell">An engineering track on the design and construction of drones, two to three times a week.</p><svg aria-hidden="true"><use href="#arrow"/></svg></div>
+      <div class="prow" role="row" data-reveal><h3 role="cell">Drone Skill Development Program</h3><span class="who" role="cell">NGOs</span><span class="len" role="cell">16 hours</span><p role="cell">A structured, beginner-friendly program for school and college students.</p><svg aria-hidden="true"><use href="#arrow"/></svg></div>
+    </div>
+    <div class="two">
+      <div data-reveal>
+        <h3>The curriculum</h3>
+        <ul class="list">
+          <li>Introduction to drones and the principles of flight</li>
+          <li>Building a drone from scratch</li>
+          <li>Programming, from blocks to Python</li>
+          <li>Integrating AI and machine learning into drones</li>
+          <li>Remote-control flight, and 3D printing</li>
+        </ul>
+      </div>
+      <div data-reveal>
+        <h3>What it gives students</h3>
+        <ul class="list">
+          <li>Early exposure to careers in drones and AI</li>
+          <li>Hands-on projects that make complex technology approachable</li>
+          <li>AI and machine learning learnt by building, not memorising</li>
+          <li>Science, mathematics and coding in a single project</li>
+        </ul>
+      </div>
+    </div>
+    <div class="folio-foot">3</div>
+  </div>
+</section>
+
+<!-- ======================== IV. SCHOOLS ======================== -->
+<section class="chapter" id="schools" aria-labelledby="h-schools">
+  <div class="wrap">
+    <div class="runhead caps" data-reveal><span>PracVerse</span><span>IV · For Schools</span></div>
+    <span class="ch-label caps" data-reveal>Chapter IV</span>
+    <h2 id="h-schools" data-split>CBSE's CT &amp; AI curriculum, <em>delivered.</em></h2>
+    <p class="lede" data-reveal>From the 2026–27 session, CBSE schools teach Computational Thinking and Artificial Intelligence in Classes 3 to 8. Most CT fits within mathematics. The AI lessons and projects in Classes 6–8 require new periods, a trained teacher and devices. That is the part PracVerse delivers.</p>
+    <div class="alloc">
+      <div class="alloc-row" data-reveal>
+        <h3>Classes 6–8<small>100 hours a year</small></h3>
+        <div class="bars" role="img" aria-label="40 hours CT in mathematics by school teachers; 20 hours AI and 40 hours projects delivered by PracVerse">
+          <div class="b-school" style="flex:40">40 h · CT in maths</div>
+          <div class="b-ai" style="flex:20">20 h · AI</div>
+          <div class="b-proj" style="flex:40">40 h · Two projects</div>
+        </div>
+      </div>
+      <div class="alloc-row" data-reveal>
+        <h3>Classes 3–5<small>50 hours a year</small></h3>
+        <div class="bars" role="img" aria-label="CT in mathematics and EVS by school teachers; about 25 hours with PracVerse">
+          <div class="b-school" style="flex:25">CT in maths &amp; EVS</div>
+          <div class="b-us" style="flex:25">~25 h · PracVerse</div>
+        </div>
+      </div>
+    </div>
+    <div class="ledger" data-reveal>
+      <div>
+        <span class="caps" style="color:var(--gold)">The school provides</span>
+        <h3>Time and a room</h3>
+        <ul class="list"><li>Two periods a week for Classes 6–8, one for Classes 3–5</li><li>A room to work in</li></ul>
+      </div>
+      <div>
+        <span class="caps" style="color:var(--gold)">PracVerse provides</span>
+        <h3>Everything else</h3>
+        <ul class="list"><li>All AI hours and both required projects per class, taught by our trainers</li><li>Kits and devices where the lab falls short</li><li>Practical exams, rubrics and journals in CBSE's format</li><li>A parents' showcase and a progress report for every child</li></ul>
+      </div>
+    </div>
+    <div class="journey" data-reveal>
+      <svg viewBox="0 0 120 60" aria-hidden="true"><path d="M6 52 C40 50 60 40 80 22 S108 8 114 6"/><circle cx="6" cy="52" r="3"/><circle cx="46" cy="46" r="3"/><circle cx="80" cy="22" r="3"/><circle cx="114" cy="6" r="3"/></svg>
+      <div>
+        <h3>A learning journey, not a list of lessons</h3>
+        <p>Each student raises a learning companion that grows as they master each topic and is assessed in evaluation rounds through the year. It grows with improvement rather than rank, so every child has a reason to keep going.</p>
+      </div>
+    </div>
+    <div class="folio-foot">4</div>
+  </div>
+</section>
+
+<!-- ======================== V. PROJECTS ======================== -->
+<section class="chapter" id="projects" aria-labelledby="h-projects">
+  <div class="wrap">
+    <div class="runhead caps" data-reveal><span>PracVerse</span><span>V · Projects</span></div>
+    <span class="ch-label caps" data-reveal>Chapter V</span>
+    <h2 id="h-projects" data-split>Projects <em>&amp; competitions.</em></h2>
+    <ol class="projects">
+      <li data-reveal><span class="num">01</span><div><h3>AI voice-controlled drone</h3><p>Students program spoken commands. Say "bye", and the drone lands.</p></div></li>
+      <li data-reveal><span class="num">02</span><div><h3>AI gesture-controlled drone</h3><p>A model trained on hand signals becomes the flight controller.</p></div></li>
+      <li data-reveal><span class="num">03</span><div><h3>Aerial cinematography</h3><p>Plan the shot, fly the camera, and tell a story from the air.</p></div></li>
+      <li data-reveal><span class="num">04</span><div><h3>Flight-path programming</h3><p>Code an autonomous route that clears every obstacle.</p></div></li>
+      <li data-reveal><span class="num">05</span><div><h3>Delivery systems</h3><p>Design a drone that delivers a payload precisely on target.</p></div></li>
+      <li data-reveal><span class="num">06</span><div><h3>3D-printed components</h3><p>Design a part on screen, print it, and fit it to the build.</p></div></li>
+    </ol>
+    <div class="folio-foot">5</div>
+  </div>
+</section>
+
+<!-- ======================== VI. PARTNERS ======================== -->
+<section class="chapter" id="partners" aria-labelledby="h-partners">
+  <div class="wrap">
+    <div class="runhead caps" data-reveal><span>PracVerse</span><span>VI · Partnerships</span></div>
+    <span class="ch-label caps" data-reveal>Chapter VI</span>
+    <h2 id="h-partners" data-split>Partnerships that <em>change how students learn.</em></h2>
+    <p class="lede" data-reveal>We work with schools, colleges, NGOs and companies. Programs fit into the existing timetable and can be funded through CSR.</p>
+    <div class="partners">
+      <div class="partner" data-reveal><span class="caps">01</span><h3>Schools</h3><p>Position your school as future-ready and NEP-aligned, and give parents a reason to choose you.</p></div>
+      <div class="partner" data-reveal><span class="caps">02</span><h3>CSR funding</h3><p>Bring drone and AI education to students who would not otherwise have access.</p></div>
+      <div class="partner" data-reveal><span class="caps">03</span><h3>Colleges</h3><p>Engineering-focused drone programs with real builds and flight testing.</p></div>
+      <div class="partner" data-reveal><span class="caps">04</span><h3>Corporates</h3><p>Workshops and outreach that associate your brand with future skills.</p></div>
+    </div>
+    <div class="folio-foot">6</div>
+  </div>
+</section>
+
+<!-- ======================== VII. FIELD NOTES ======================== -->
+<section class="chapter" id="field-notes" aria-labelledby="h-notes">
+  <div class="wrap">
+    <div class="runhead caps" data-reveal><span>PracVerse</span><span>VII · Field Notes</span></div>
+    <span class="ch-label caps" data-reveal>Chapter VII</span>
+    <h2 id="h-notes" data-split>Notes <em>from the field.</em></h2>
+    <div class="events">
+      <article class="event" data-reveal><span class="caps">Drone Tech Workshop &amp; Expo 2025</span><h3>Reviewed by the Chief Minister</h3><p>Hon'ble Chief Minister Dr. Mohan Yadav tested and commended our programmable drone technology, alongside MPCST, MPSEDC and IIT Indore.</p></article>
+      <article class="event" data-reveal><span class="caps">The Beacon School, Gurugram</span><h3>Drone workshop</h3><p>Students assembled a drone and learnt the function of each core component.</p></article>
+      <article class="event" data-reveal><span class="caps">R.N. Podar School, Mumbai</span><h3>AI in flight</h3><p>How artificial intelligence and machine learning make drones more capable and autonomous.</p></article>
+    </div>
+    <figure class="feature-quote" data-reveal>
+      <blockquote>A Grade 2 child confidently used scientific terms like lift and drag, concepts usually taught in higher classes, just through the drone sessions.</blockquote>
+      <figcaption><b>Mrs. Vamsheepriya Amar</b><span>Principal, MVJ International School, Bangalore</span></figcaption>
+    </figure>
+    <div class="quotes">
+      <figure data-reveal><blockquote>We witnessed voice-command control where saying "bye" made the drone land. Technology is evolving fast, and young learners are adapting impressively.</blockquote><figcaption><b>Dr. Mohan Yadav</b>, Chief Minister of Madhya Pradesh</figcaption></figure>
+      <figure data-reveal><blockquote>An immersive experience, especially the physical flying. We will remember this for a long time.</blockquote><figcaption><b>Akshra &amp; Ananya</b>, Grade 10, Junior Drone Pilots</figcaption></figure>
+    </div>
+    <div class="folio-foot">7</div>
+  </div>
+</section>
+
+<!-- ======================== VIII. AUTHORS ======================== -->
+<section class="chapter" id="authors" aria-labelledby="h-authors">
+  <div class="wrap">
+    <div class="runhead caps" data-reveal><span>PracVerse</span><span>VIII · The Authors</span></div>
+    <span class="ch-label caps" data-reveal>Chapter VIII</span>
+    <h2 id="h-authors" data-split>The <em>founders.</em></h2>
+    <p class="lede" data-reveal>Our mission is to make emerging technology something every student can hold, from their first years of school to college.</p>
+    <div class="authors">
+      <div class="author" data-reveal><div class="mono">HW</div><h3>Harsh Wardhan</h3><p>IIT Indore · Drone Pilot</p></div>
+      <div class="author" data-reveal><div class="mono">H</div><h3>Harshika</h3><p>Delhi University · Drone Pilot</p></div>
+      <div class="author" data-reveal><div class="mono">YW</div><h3>Yash Wardhan</h3><p>IIM Kozhikode · Drone Pilot</p></div>
+    </div>
+    <div class="folio-foot">8</div>
+  </div>
+</section>
+
+<!-- ======================== IX. CORRESPONDENCE ======================== -->
+<section class="chapter" id="correspondence" aria-labelledby="h-corr">
+  <div class="wrap">
+    <div class="runhead caps" data-reveal><span>PracVerse</span><span>IX · Correspondence</span></div>
+    <span class="ch-label caps" data-reveal>Chapter IX</span>
+    <h2 id="h-corr" data-split>Your school's <em>next chapter.</em></h2>
+    <p class="lede" data-reveal>Tell us about your school. We will arrange a visit and a demonstration session with your students.</p>
+    <div class="corr">
+      <div class="letterhead" data-reveal>
+        <dl>
+          <div><dt class="caps">Telephone</dt><dd><a href="tel:+917738700773">+91 77387 00773</a><br><a href="tel:+919004802817">+91 90048 02817</a></dd></div>
+          <div><dt class="caps">Email</dt><dd><a href="mailto:contact@pracverse.com">contact@pracverse.com</a></dd></div>
+          <div><dt class="caps">Address</dt><dd>A321, Royal Palms, Goregaon East<br>Mumbai 400065</dd></div>
+        </dl>
+      </div>
+      <form class="letter" id="letter" novalidate data-reveal>
+        <div class="fr">
+          <div class="f"><label class="caps" for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="f"><label class="caps" for="f-org">School or organisation</label><input id="f-org" name="org" autocomplete="organization" required></div>
+        </div>
+        <div class="fr">
+          <div class="f"><label class="caps" for="f-role">Role</label>
+            <select id="f-role" name="role"><option>Principal / Trustee</option><option>Teacher</option><option>Parent</option><option>College</option><option>CSR / Corporate</option><option>Other</option></select></div>
+          <div class="f"><label class="caps" for="f-phone">Telephone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+        </div>
+        <div class="f"><label class="caps" for="f-msg">Message</label><textarea id="f-msg" name="msg" rows="3"></textarea></div>
+        <p class="form-err" id="formErr" role="alert"></p>
+        <div><button class="btn btn-solid" type="submit">Send enquiry <svg><use href="#arrow"/></svg></button></div>
+        <p class="form-note">Opens your email application with the details filled in, addressed to contact@pracverse.com.</p>
+      </form>
+    </div>
+    <div class="folio-foot">9</div>
+  </div>
+</section>
+</main>
+
+<footer class="colophon">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="48" height="36" style="filter:brightness(0) invert(1)"><span>PRACVERSE</span></a>
+        <p class="motto">Where every lesson is practical.</p>
+      </div>
+      <div><h4>Contents</h4><ul><li><a href="#premise">Premise</a></li><li><a href="#method">Method</a></li><li><a href="#programs">Programs</a></li><li><a href="#field-notes">Field Notes</a></li></ul></div>
+      <div><h4>Programs for</h4><ul><li><a href="#schools">Schools</a></li><li><a href="#partners">Colleges</a></li><li><a href="#partners">NGOs</a></li><li><a href="#partners">Corporates</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:contact@pracverse.com">contact@pracverse.com</a></li><li><a href="tel:+917738700773">+91 77387 00773</a></li><li><a href="tel:+919004802817">+91 90048 02817</a></li><li>Goregaon East, Mumbai</li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2026 PracVerse. All rights reserved.</span><span>Founded by alumni of IIT &amp; IIM</span></div>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
